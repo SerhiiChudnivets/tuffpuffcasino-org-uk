@@ -1,115 +1,15 @@
 {
   "name": "tuffpuffcasino.org.uk",
   "site_name": "TuffPuff Casino UK – 240% up to £2,125 + 300 Free Spins",
-  "html_head": "<link rel=\"canonical\" href=\"https://mythoswin-casino.co.uk/en-gb/\">\n<link rel=\"alternate\" href=\"https://mythoswin-casino.co.uk/en-gb/\" hreflang=\"en-GB\">\n<link rel=\"alternate\" href=\"https://mythoswin-casino.co.uk/\" hreflang=\"en\">",
+  "html_head": "<link rel=\"canonical\" href=\"https://tuffpuffcasino.org.uk/\">\n<link rel=\"alternate\" href=\"https://tuffpuffcasino.org.uk/\" hreflang=\"x-default\">\n<style>.content-wrapper a{color:#59FF8B !important;}</style>",
   "template": "tupchiy",
   "language_code": "en",
   "allow_indexing": false,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
-  "content": "<p></p>",
-  "pages": [
-    {
-      "id": 234,
-      "title": "TuffPuff Casino",
-      "slug": "en-gb",
-      "content": "<p></p>",
-      "seoTitle": "TuffPuff Casino UK – 240% up to £2,125 + 300 Free Spins",
-      "seoDescription": "TuffPuff Casino UK: 240% welcome pack up to £2,125 + 300 free spins, daily and weekly cashback, reloads, tournaments, slots, live casino and mobile apps.",
-      "htmlHead": "<link rel=\"canonical\" href=\"https://mythoswin-casino.co.uk/en-gb/\">\n<link rel=\"alternate\" href=\"https://mythoswin-casino.co.uk/en-gb/\" hreflang=\"en-GB\">\n<link rel=\"alternate\" href=\"https://mythoswin-casino.co.uk/\" hreflang=\"en\">",
-      "gptPrompt": "",
-      "heroTitle": "TuffPuff Casino UK – Slots, Live Games and a 240% Welcome Pack",
-      "heroSubtitle": "PLAY TUFF. WIN BIG.",
-      "heroBadge": "TuffPuff Casino – Rewards Every Day of the Week",
-      "ctaText": "Get Bonus",
-      "tagline": "240% UP TO £2,125 + 300 FREE SPINS",
-      "heroImage": "/uploads/tuffpuff-casino-baner.webp",
-      "template": "homepage",
-      "isHomepage": false,
-      "order": 0,
-      "lang": "en-GB",
-      "faqTitle": "FAQ",
-      "popupText": "240% + 300 FS",
-      "popupLogo": "/uploads/tuffpuff-casino-logo.webp",
-      "sections": null,
-      "slots": [
-        {
-          "link": "/play/",
-          "logo": "/uploads/0c640e3515557f98e832fb6856fdc7e6.webp",
-          "name": "Bankin More Bacon",
-          "Name": "Bankin More Bacon",
-          "logo_alt": "bankin more bacon"
-        },
-        {
-          "link": "/play/",
-          "logo": "/uploads/3a977159d4449d04c5b5e93e231f52fe.webp",
-          "name": "Lucky Money",
-          "Name": "Lucky Money",
-          "logo_alt": "lucky money"
-        },
-        {
-          "link": "/play/",
-          "logo": "/uploads/25daedf6b4aef875ccf8367c89120d06.webp",
-          "name": "Santas Wonderland",
-          "Name": "Santas Wonderland",
-          "logo_alt": "santas wonderland"
-        },
-        {
-          "link": "/play/",
-          "logo": "/uploads/5bf05f7c417802687f92671178ddb8ed.webp",
-          "name": "Joker Stoker",
-          "Name": "Joker Stoker",
-          "logo_alt": "joker stoker"
-        }
-      ],
-      "bonuses": [
-        {
-          "link": "/play/",
-          "logo": "/uploads/450099aa7fc2b4648ed08d1fbfe798f9.webp",
-          "name": "240% + 300 Free Spins",
-          "Name": "240% + 300 Free Spins"
-        },
-        {
-          "link": "/play/",
-          "logo": "/uploads/d7412f5a54360e0dea0e3c2f1f15fc42.webp",
-          "name": "7% Daily Cashback",
-          "Name": "7% Daily Cashback"
-        },
-        {
-          "link": "/play/",
-          "logo": "/uploads/bonus61.webp",
-          "name": "15% Weekly Cashback",
-          "Name": "15% Weekly Cashback"
-        },
-        {
-          "link": "/play/",
-          "logo": "/uploads/c3d34f35a05dfb63e29f2e0393c34613.webp",
-          "name": "50% Street Reload",
-          "Name": "50% Street Reload"
-        }
-      ],
-      "faq": [],
-      "globalSlotSetId": null,
-      "globalReviewSetId": null,
-      "websiteId": 281,
-      "createdAt": {},
-      "updatedAt": {},
-      "globalSlotSet": null,
-      "globalReviewSet": null,
-      "popup_text": "240% + 300 FS",
-      "popup_logo": "/uploads/tuffpuff-casino-logo.webp",
-      "hero_title": "TuffPuff Casino UK – Slots, Live Games and a 240% Welcome Pack",
-      "hero_subtitle": "PLAY TUFF. WIN BIG.",
-      "hero_image": "/uploads/tuffpuff-casino-baner.webp",
-      "seo_title": "TuffPuff Casino UK – 240% up to £2,125 + 300 Free Spins",
-      "seo_description": "TuffPuff Casino UK: 240% welcome pack up to £2,125 + 300 free spins, daily and weekly cashback, reloads, tournaments, slots, live casino and mobile apps.",
-      "html_head": "<link rel=\"canonical\" href=\"https://mythoswin-casino.co.uk/en-gb/\">\n<link rel=\"alternate\" href=\"https://mythoswin-casino.co.uk/en-gb/\" hreflang=\"en-GB\">\n<link rel=\"alternate\" href=\"https://mythoswin-casino.co.uk/\" hreflang=\"en\">",
-      "faq_title": "FAQ",
-      "hero_badge": "TuffPuff Casino – Rewards Every Day of the Week",
-      "cta_text": "Get Bonus"
-    }
-  ],
+  "content": "<p>TuffPuff Casino is a young brand with a bold street-style look and a simple idea behind it: give players a big start, then keep the rewards coming every single day. Thousands of slots, live dealer tables, jackpots and instant games sit in one lobby, while cashback, reloads, tournaments and a loyalty programme make sure the action does not stop after the first deposit.</p><p>This page covers everything you need to know before you play: the welcome pack and how to claim it, the regular promotions, the game lobby, registration and the mobile app, payments and the rules that keep your play safe. Whether you search for TuffPuff, Tuff Puff Casino or Casino TuffPuff, you end up at the same site with the same account.</p><h2>What Makes TuffPuff Casino Different</h2><p>Most casinos put everything into the welcome offer and then go quiet. TuffPuff works the other way round. The welcome pack is spread across three deposits, and after that there is a promotion for almost every day of the week: cashback every day, a bigger cashback on Mondays, a reload on Wednesdays and another one from Friday to Sunday.</p><p>Here is what stands out at TuffPuff Casino UK:</p><p>· &nbsp; &nbsp; &nbsp; &nbsp; A 240% welcome pack worth up to £2,125 plus 300 free spins over three deposits.</p><p>· &nbsp; &nbsp; &nbsp; &nbsp; A choice between a Standard and a High-Roller first deposit bonus.</p><p>· &nbsp; &nbsp; &nbsp; &nbsp; Daily cashback, weekly cashback and two reloads every week.</p><p>· &nbsp; &nbsp; &nbsp; &nbsp; Regular tournaments and a loyalty programme for active players.</p><p>· &nbsp; &nbsp; &nbsp; &nbsp; Slots, live casino, jackpots, bonus buy and instant games from well-known studios.</p><p>· &nbsp; &nbsp; &nbsp; &nbsp; Apps for iOS and Android, plus 24/7 live chat.</p><p>Before you choose a new casino, it makes sense to compare the offers yourself rather than rely on a single TuffPuff Casino Review.</p><p>The name says a lot about the style. Tuff Puff is built around a confident, slightly rebellious character, and the same energy runs through the promotions: reloads are called Hustle and Street, and the welcome offer is designed to give you plenty of fuel for your first sessions. Behind the bold design, the casino keeps things practical, with a clean lobby, a fast search bar and filters by provider that help you find the right game in seconds.</p><h2>TuffPuff Casino Bonus – 240% Welcome Pack</h2><p>The TuffPuff Casino Bonus for new players covers your first three deposits and adds up to £2,125 in bonus funds plus 300 free spins. Free spins are credited in daily portions of 25, so you get something new to play for several days in a row.</p><table style=\"min-width: 465px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"width: 146px;\"><col style=\"width: 145px;\"><col style=\"width: 149px;\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Deposit</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"146\"><p>Bonus</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"145\"><p>Free spins</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"149\"><p>Minimum deposit</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>1st deposit – Standard</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"146\"><p>100% up to £128</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"145\"><p>50</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"149\"><p>£17</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>1st deposit – High-Roller</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"146\"><p>50% up to £1,700</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"145\"><p>100</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"149\"><p>£425</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>2nd deposit</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"146\"><p>80% up to £170</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"145\"><p>75</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"149\"><p>£17</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>3rd deposit</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"146\"><p>60% up to £255</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"145\"><p>125</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"149\"><p>£17</p></td></tr></tbody></table><p>You do not need a TuffPuff Casino Promo Code to claim the welcome pack. After a qualifying deposit, simply open the My Bonuses section and activate the offer within 48 hours. There is no TuffPuff Casino No Deposit Bonus at the moment, so the welcome pack, the free spins that come with it and the cashback offers are the main ways to boost your balance.</p><img class=\"max-w-full h-auto rounded\" src=\"/uploads/tuffpuff-casino-bonus.webp\" alt=\"TuffPuff Casino Bonus and Weekly Promotions\"><h3>Standard or High-Roller First Deposit</h3><p>The first deposit is where you make a choice. The Standard option suits most players: deposit from £17 and get a 100% match up to £128 plus 50 TuffPuff Casino Free Spins. If you plan to start bigger, the High-Roller option gives 50% up to £1,700 plus 100 free spins for deposits of £425 or more. Whichever you choose, the second and third deposit bonuses stay the same.</p><h3>Wagering and Bonus Rules</h3><p>All bonuses and free spins in the welcome pack carry a x45 wagering requirement on the bonus amount, which must be completed within 5 days of activation. The maximum bet with an active bonus is £4.25, including bonus buy features. Winnings from each welcome bonus, including the free spins, are capped at five times the deposit used to claim it. Read the bonus terms before you activate an offer, as they decide how quickly bonus money can turn into withdrawable cash. Because the wagering window is short, it is worth activating each bonus only when you have time to play, and choosing games from the Play With Bonus section that count towards the requirement.</p><h2>Cashback and Weekly Reloads</h2><p>After the welcome pack, TuffPuff keeps a promotion running on almost every day of the week. Cashback returns part of your losses, while reloads add extra funds to your deposits.</p><table style=\"min-width: 417px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"width: 194px;\"><col style=\"width: 198px;\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Promotion</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"194\"><p>Offer</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"198\"><p>When</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Daily Cashback</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"194\"><p>7% up to £128</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"198\"><p>Every day</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Weekly Cashback</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"194\"><p>15% up to £255</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"198\"><p>Every Monday</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Hustle Bonus</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"194\"><p>40% up to £213</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"198\"><p>Every Wednesday</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Street Reload</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"194\"><p>50% up to £255</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"198\"><p>Friday to Sunday</p></td></tr></tbody></table><p>On top of these, the Bonus Wheel offers extra prizes through the casino's Telegram bot, and the Telegram channel regularly shares exclusive bonuses. Each promotion has its own terms, and only one bonus can be active at a time, so finish your current offer before you claim the next one. With cashback running every day, TuffPuff Casino gives you a safety net even in sessions that do not go your way, which makes it easier to plan your budget across the week.</p><h2>TuffPuff Casino Games</h2><p>The TuffPuff Casino Games lobby is split into clear categories: Popular, Hot, New Games, Slots, Live Casino, Jackpot, Bonus Buy, Instant Games and Play With Bonus, which shows titles you can use while a bonus is active. Many games can be tried in demo mode before you play for real money.</p><img class=\"max-w-full h-auto rounded\" src=\"/uploads/tuffpuff-casino-slots.webp\" alt=\"TuffPuff Casino Games and Slots\"><h3>Slots and Bonus Buy</h3><p>Slots make up most of the collection, from classic fruit machines to modern video slots with cascading reels, multipliers and hold-and-win rounds. Popular titles include Wanted Dead or a Wild from Hacksaw Gaming, Mighty Wild: Panther from VoltEnt, Thunder Coins: Hold and Win from Playson, Bonanza Trillion from BGaming and Hell Hot 100 from Endorphina. The Bonus Buy section collects slots where you can jump straight into the feature round, which is popular with players who want faster action. Use the provider filter to browse games from a single studio, or check the Hot section to see which slots other players at TuffPuff Casino are enjoying right now.</p><h3>Live Casino</h3><p>The live casino streams roulette, blackjack, baccarat and game shows with real dealers in real time. Tables cover a wide range of stakes, so both careful players and high rollers can find a seat. Remember that bonus terms may limit which games count towards wagering, so check the rules before you take an active bonus to the live tables.</p><h3>Jackpots and Instant Games</h3><p>The jackpot section brings together games with growing and fixed prize pools, while instant games offer quick rounds that end in seconds. Crash games and other instant titles are easy to learn and suit short sessions, and seasonal sections such as Christmas games add fresh themes throughout the year.</p><h2>Tournaments and Loyalty Program</h2><p>TuffPuff runs regular tournaments where you collect points by playing selected games and compete for a share of the prize pool on a leaderboard. They add an extra layer of competition to your usual sessions and can bring prizes on top of your normal winnings. Each tournament has its own list of eligible games, minimum bet and duration, so check the rules on the tournament page before you join, and keep an eye on the leaderboard to see how close you are to the prize places.</p><p>The loyalty programme rewards regular play. The more you play, the higher you climb, unlocking better rewards along the way. Together with the daily and weekly promotions, this means that active players at TuffPuff Casino are rewarded long after the welcome pack has been used.</p><h2>TuffPuff Casino Registration, Login and Mobile App</h2><p>Opening an account at TuffPuff Casino takes only a minute. Click Sign Up, enter your email and a password or use the quick sign-up option, confirm that you are over 18 and accept the terms. Then make your first deposit and activate the welcome bonus in My Bonuses.</p><img class=\"max-w-full h-auto rounded\" src=\"/uploads/tuffpuff-casino-register.webp\" alt=\"TuffPuff Casino Registration and Login\"><p>To return later, click Log In at the top of the page and enter your details. If you forget your password, you can reset it from the login window.</p><p>The site works smoothly on phones and tablets, and the TuffPuff App is available for iOS and Android for quicker access from your home screen. Your balance, active bonuses and game history are the same on every device, so you can switch from desktop to mobile at any time. Promotions, tournaments and live chat are all available in the app too, so you never miss a daily cashback or a Hustle Bonus when you are away from your computer.</p><h2>Payments and Withdrawals</h2><p>All amounts on this page are shown in pounds sterling. The cashier at TuffPuff supports a range of payment options, and the full list available for your account is shown when you open it.</p><table style=\"min-width: 319px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"width: 294px;\"></colgroup><tbody><tr><td colspan=\"1\" rowspan=\"1\"><p>Payment type</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"294\"><p>Examples</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Cards</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"294\"><p>Visa, Mastercard</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>E-wallets</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"294\"><p>MiFinity</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Bank payments</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"294\"><p>Bank transfer, Zimpler</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Cryptocurrency</p></td><td colspan=\"1\" rowspan=\"1\" colwidth=\"294\"><p>Several popular coins</p></td></tr></tbody></table><p>Deposits are usually credited straight away, so you can start playing immediately. Before your first withdrawal, the casino asks you to verify your account with a photo ID and a proof of address. Complete verification early, withdraw to a method in your own name and remember that any active bonus must be wagered before bonus winnings can be paid out. If you have questions about a payment, live chat is available around the clock. The support team at TuffPuff Casino can check the status of your request, explain the verification steps and help with any issue related to deposits or withdrawals.</p><h2>Licence, Safety and Responsible Gaming</h2><p>TuffPuff is operated by GBL Solutions N.V., a company registered in Curaçao and regulated by the Curaçao Gaming Control Board under licence OGL/2024/589/0556. Your data and payments are protected by encryption, and every account is verified before withdrawals. Before you register, check the list of accepted countries in the Terms and Conditions to make sure the casino is available where you live.</p><p>Gambling should always be entertainment. Set a budget before you play, take regular breaks and never chase losses. Treat the money you deposit as the cost of entertainment rather than a way to earn, and stop if you feel stressed or tempted to win back what you have lost. Deposit limits, session reminders and self-exclusion can be set up in a few clicks. Responsible gaming tools are available in your account settings, and if gambling stops being fun, free and confidential help is available from GamCare, BeGambleAware and Gambling Therapy.</p>",
+  "pages": [],
   "faq_schema": {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -184,14 +84,14 @@
   "home_name": "TuffPuff Casino",
   "subdomains": null,
   "accent_color": "#e8e8e8",
-  "main_background": "#060B12",
-  "secondary_background": "#0E1929",
-  "button_background": "#00AAC6",
-  "button_text_color": "#060B12",
-  "text_color": "#F5F8F8",
-  "color_highlight_text": "#83EAFF",
-  "color_main_btn_text": "#060B12",
-  "cta_background": "#00CFEE",
+  "main_background": "#18143B",
+  "secondary_background": "#221E42",
+  "button_background": "#2B2749",
+  "button_text_color": "#FFFFFF",
+  "text_color": "#FFFFFF",
+  "color_highlight_text": "#59FF8B",
+  "color_main_btn_text": "#000000",
+  "cta_background": "#59FF8B",
   "logo": {
     "url": "/uploads/tuffpuff-casino-logo.webp"
   },
@@ -210,7 +110,7 @@
     },
     {
       "link": "/play/",
-      "label": "Wheel of Gods",
+      "label": "Tournaments",
       "submenu": [],
       "openInNewTab": false
     },
@@ -237,6 +137,12 @@
       "label": "FAQ",
       "submenu": [],
       "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Payments",
+      "submenu": [],
+      "openInNewTab": false
     }
   ],
   "footer_menu": [
@@ -248,13 +154,19 @@
     },
     {
       "link": "/play/",
-      "label": "Sports",
+      "label": "Loyalty Program",
       "submenu": [],
       "openInNewTab": false
     },
     {
       "link": "/play/",
       "label": "Withdrawals",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Terms & Conditions",
       "submenu": [],
       "openInNewTab": false
     },
@@ -267,11 +179,6 @@
   ],
   "footer_images": [
     {
-      "link": "https://www.gamcare.org.uk/",
-      "image": "/uploads/1bfe3b454cda5ccf482e868ba2dfdc15.webp",
-      "image_alt": "gamcare"
-    },
-    {
       "link": "/play/",
       "image": "/uploads/6e4898443d8c7a6d3f85c8c699adf4b8.svg",
       "image_alt": "visa"
@@ -283,18 +190,13 @@
     },
     {
       "link": "/play/",
-      "image": "/uploads/657303d64f52b7d3416483142b9b416c.svg",
-      "image_alt": "skrill"
-    },
-    {
-      "link": "/play/",
-      "image": "/uploads/d3d357852a0994aad4f4fb0220ca2058.svg",
-      "image_alt": "neteller"
-    },
-    {
-      "link": "/play/",
       "image": "/uploads/767309a1bb8da0f68e987f277a6ebbf1.webp",
       "image_alt": "bitcoin"
+    },
+    {
+      "link": "/play/",
+      "image": "/uploads/29ad6e8e1fc087f97738038aa420f4ea.svg",
+      "image_alt": "18+"
     }
   ],
   "Slots": [
@@ -381,8 +283,8 @@
     }
   ],
   "url": "tuffpuffcasino.org.uk",
-  "_generated_at": "2026-12-03T13:07:42.750Z",
+  "_generated_at": "2026-12-03T13:58:04.776Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-03T13:07:43.399Z",
-  "_deploy_trigger": "qkx2m"
+  "_last_deploy": "2026-12-03T13:58:05.516Z",
+  "_deploy_trigger": "665z7a"
 }

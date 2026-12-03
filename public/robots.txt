@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /trackback/
 Disallow: /play/*
 
-Sitemap: https://mythoswin-casino.co.uk/sitemap.xml
+Sitemap: https://tuffpuffcasino.org.uk/sitemap.xml
