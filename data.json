@@ -1,10 +1,10 @@
 {
   "name": "tuffpuffcasino.org.uk",
   "site_name": "TuffPuff Casino UK – 240% up to £2,125 + 300 Free Spins",
-  "html_head": "<link rel=\"canonical\" href=\"https://tuffpuffcasino.org.uk/\">\n<style>.content-wrapper a{color:#59FF8B !important;}</style>",
+  "html_head": "<meta name=\"google-site-verification\" content=\"sFkBGLgDlFPv_nGP19kTYT4_Fkk7ycsBNov0H63A0RA\" />\n<link rel=\"canonical\" href=\"https://tuffpuffcasino.org.uk/\">\n<style>.content-wrapper a{color:#59FF8B !important;}</style>",
   "template": "tupchiy",
   "language_code": "en-GB",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
@@ -64,7 +64,7 @@
       }
     ]
   },
-  "seo_description": "TuffPuff Casino UK: 240% welcome pack up to £2,125 + 300 free spins, daily and weekly cashback, reloads, tournaments, slots, live casino and mobile apps.",
+  "seo_description": "TuffPuff Casino UK: 240% welcome pack up to £2,125 + 300 free spins, daily and weekly cashback, reloads, tournaments, slots, live casino and mobile apps. ",
   "redirect_site": null,
   "hero_title": "TuffPuff Casino UK – Slots, Live Games and a 240% Welcome Pack",
   "hero_subtitle": "PLAY TUFF. WIN BIG.",
@@ -283,8 +283,8 @@
     }
   ],
   "url": "tuffpuffcasino.org.uk",
-  "_generated_at": "2026-12-03T14:32:32.207Z",
+  "_generated_at": "2026-12-03T16:31:44.159Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-03T14:32:32.929Z",
-  "_deploy_trigger": "kqa6gf"
+  "_last_deploy": "2026-12-03T16:31:44.995Z",
+  "_deploy_trigger": "qs7orx"
 }
