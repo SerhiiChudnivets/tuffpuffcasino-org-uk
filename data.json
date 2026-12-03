@@ -1,7 +1,7 @@
 {
   "name": "tuffpuffcasino.org.uk",
   "site_name": "TuffPuff Casino UK – 240% up to £2,125 + 300 Free Spins",
-  "html_head": "<link rel=\"canonical\" href=\"https://tuffpuffcasino.org.uk/\">\n<link rel=\"alternate\" href=\"https://tuffpuffcasino.org.uk/\" hreflang=\"x-default\">\n<style>.content-wrapper a{color:#59FF8B !important;}</style>",
+  "html_head": "<link rel=\"canonical\" href=\"https://tuffpuffcasino.org.uk/\">\n<style>.content-wrapper a{color:#59FF8B !important;}</style>",
   "template": "tupchiy",
   "language_code": "en",
   "allow_indexing": false,
@@ -283,8 +283,8 @@
     }
   ],
   "url": "tuffpuffcasino.org.uk",
-  "_generated_at": "2026-12-03T14:19:47.162Z",
+  "_generated_at": "2026-12-03T14:31:17.700Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-03T14:19:47.846Z",
-  "_deploy_trigger": "jzhdv"
+  "_last_deploy": "2026-12-03T14:31:18.467Z",
+  "_deploy_trigger": "1k9cbe"
 }
