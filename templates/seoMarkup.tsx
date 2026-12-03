@@ -1,8 +1,16 @@
 import React from 'react'
 
 /**
- * Автоматична мікророзмітка (JSON-LD WebPage + Organization) та OpenGraph/Twitter теги.
+ * Автоматична мікророзмітка (JSON-LD) та OpenGraph/Twitter теги.
  *
+ * - JSON-LD — один блок з "@graph" у такому порядку:
+ *     1. Organization — описана ОДИН раз, з логотипом (ImageObject);
+ *     2. WebPage — WebSite, breadcrumbs вкладені; на Organization і логотип — посилання {"@id"},
+ *        валідатор розгортає їх, тож усередині WebPage видно повну організацію з лого;
+ *     3. FAQPage — окремим вузлом, якщо на сторінці є FAQ.
+ *   Як на mrsloty-casino.co.uk: однакові @id, організація одна, тому й лого одне.
+ *   Organization стоїть першою, а WebSite має hasPart → поточна сторінка — так validator.schema.org
+ *   показує Organization, WebPage і FAQPage окремими вкладками (перевірено на валідаторі).
  * - JSON-LD генерується завжди, динамічно для кожної сторінки.
  * - OG/Twitter теги додаються тільки якщо такого тегу ще немає в html_head сторінки
  *   (те, що прописано вручну в html_head — головніше).
@@ -35,6 +43,10 @@ export interface SeoMarkupInput {
   updatedAt?: unknown
   /** Вміст html_head, який вже виводиться на сторінці */
   htmlHead?: string
+  /** Питання FAQ, які виводяться на сторінці */
+  faqs?: { question?: string; answer?: string }[]
+  /** Чи виводити FAQPage (поле faq_schema у data.json) */
+  faqSchema?: boolean
 }
 
 const getMedia = (media: Media): { url: string; width?: number; height?: number } | null => {
@@ -143,8 +155,11 @@ export function renderSeoMarkup(input: SeoMarkupInput): React.ReactElement[] {
     })
   }
 
+  const faqItems = (input.faqs || []).filter((f) => f && f.question && f.answer)
+  const hasFaq = Boolean(input.faqSchema) && faqItems.length > 0
+  const faqId = `${pageUrl}#faq`
+
   const webPage = {
-    '@context': 'https://schema.org',
     '@type': 'WebPage',
     '@id': pageUrl,
     url: pageUrl,
@@ -160,7 +175,9 @@ export function renderSeoMarkup(input: SeoMarkupInput): React.ReactElement[] {
       name: brand,
       description: host,
       inLanguage: siteLang,
-      publisher: organization,
+      publisher: { '@id': organization['@id'] },
+      // Сайт містить цю сторінку — потрібно, щоб валідатор показував Organization окремою вкладкою
+      hasPart: { '@id': pageUrl },
       potentialAction: {
         '@type': 'SearchAction',
         target: {
@@ -174,9 +191,9 @@ export function renderSeoMarkup(input: SeoMarkupInput): React.ReactElement[] {
         },
       },
     },
-    ...(isHomepage ? { about: organization } : {}),
+    ...(isHomepage ? { about: { '@id': organization['@id'] } } : {}),
     // image — тільки на головній сторінці
-    ...(isHomepage && logoObject ? { image: logoObject } : {}),
+    ...(isHomepage && logoObject ? { image: { '@id': logoObject['@id'] } } : {}),
     breadcrumb: {
       '@type': 'BreadcrumbList',
       '@id': `${pageUrl}#breadcrumb`,
@@ -184,14 +201,23 @@ export function renderSeoMarkup(input: SeoMarkupInput): React.ReactElement[] {
     },
   }
 
-  const organizationSchema = {
+
+  const faqPage = hasFaq
+    ? {
+        '@type': 'FAQPage',
+        '@id': faqId,
+        inLanguage: pageLang,
+        mainEntity: faqItems.map((f) => ({
+          '@type': 'Question',
+          name: f.question,
+          acceptedAnswer: { '@type': 'Answer', text: f.answer },
+        })),
+      }
+    : null
+
+  const schemaGraph = {
     '@context': 'https://schema.org',
-    '@type': 'Organization',
-    '@id': `${siteUrl}#organization`,
-    name: brand,
-    alternateName,
-    url: siteUrl,
-    ...(logoMedia ? { logo: absoluteUrl(logoMedia.url) } : {}),
+    '@graph': [organization, webPage, ...(faqPage ? [faqPage] : [])],
   }
 
   const ogImage = getMedia(input.image) || getMedia(data.main_background_img)
@@ -219,7 +245,6 @@ export function renderSeoMarkup(input: SeoMarkupInput): React.ReactElement[] {
 
   return [
     ...autoMeta,
-    jsonLd('schema-webpage', webPage),
-    jsonLd('schema-organization', organizationSchema),
+    jsonLd('schema-graph', schemaGraph),
   ]
 }

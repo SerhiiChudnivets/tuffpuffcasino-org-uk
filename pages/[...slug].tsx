@@ -183,7 +183,7 @@ export const getStaticProps: GetStaticProps = async ({ params }) => {
     popup_logo: data.popup_logo,
     footer_images: data.footer_images,
     footerImages: data.footerImages,
-    faq_schema: data.faq_schema,
+    faq_schema: Boolean(data.faq_schema),
   }
 
   return {

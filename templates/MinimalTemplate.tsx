@@ -2,6 +2,50 @@ import React, { useEffect, useState } from 'react'
 import Head from 'next/head'
 import { renderSeoMarkup } from './seoMarkup'
 
+/**
+ * Ділить HTML-контент (поле content з Постмаксу) на <section> по H2:
+ * кожен H2 верхнього рівня + усе до наступного H2 → <section>. Контент до першого H2 лишається як є.
+ * H2, вкладені в інші блоки, не чіпаються. <section> без стилів — візуально нічого не змінюється.
+ */
+const H2_SECTION_VOID_TAGS = new Set([
+  'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input',
+  'link', 'meta', 'param', 'source', 'track', 'wbr',
+])
+
+function wrapH2Sections(html: string): string {
+  if (!html || !/<h2[\s>]/i.test(html)) return html
+
+  // Позиції H2, що стоять на верхньому рівні контенту (глибина вкладеності 0)
+  const splitPoints: number[] = []
+  const tagRegex = /<!--[\s\S]*?-->|<(\/?)([a-zA-Z][\w:-]*)\b[^>]*?(\/?)>/g
+  let depth = 0
+  let match: RegExpExecArray | null
+
+  while ((match = tagRegex.exec(html)) !== null) {
+    if (match[0].startsWith('<!--')) continue
+    const isClosing = match[1] === '/'
+    const tag = match[2].toLowerCase()
+    const selfClosing = match[3] === '/' || H2_SECTION_VOID_TAGS.has(tag)
+
+    if (isClosing) {
+      depth = Math.max(0, depth - 1)
+    } else {
+      if (tag === 'h2' && depth === 0) splitPoints.push(match.index)
+      if (!selfClosing) depth += 1
+    }
+  }
+
+  if (splitPoints.length === 0) return html
+
+  let result = html.slice(0, splitPoints[0])
+  splitPoints.forEach((start, i) => {
+    const end = i + 1 < splitPoints.length ? splitPoints[i + 1] : html.length
+    result += `<section>${html.slice(start, end)}</section>`
+  })
+  return result
+}
+
+
 interface MediaFile {
   id?: number
   name?: string
@@ -586,23 +630,6 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
   const siteFaqs = Array.isArray(site.faq) ? site.faq : Array.isArray(site.FAQ) ? site.FAQ : []
   const faqs: { id?: number; question: string; answer: string }[] = pageFaqs.length > 0 ? pageFaqs : siteFaqs
 
-  useEffect(() => {
-    if (site.faq_schema && faqs.length > 0 && typeof document !== 'undefined') {
-      const faqSchema = {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": faqs.map(({ question, answer }) => ({
-          "@type": "Question", "name": question,
-          "acceptedAnswer": { "@type": "Answer", "text": answer }
-        }))
-      }
-      const script = document.createElement("script")
-      script.type = "application/ld+json"
-      script.text = JSON.stringify(faqSchema)
-      document.head.appendChild(script)
-      return () => { document.head.removeChild(script) }
-    }
-  }, [faqs, site.faq_schema])
 
   const replaceVariables = (content: string): string => {
     if (!content) return content
@@ -664,11 +691,11 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
   return (
     <>
       <Head>
+        <meta charSet="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>{pageSeoTitle || page.title || site.site_name || site.name}</title>
         {metaDescription && <meta name="description" content={metaDescription} />}
         <meta name="robots" content={site.allow_indexing ? 'index,follow' : 'noindex,nofollow'} />
-        <meta charSet="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
         {htmlHeadContent && renderHeadTags(htmlHeadContent)}
         {renderSeoMarkup({
           data,
@@ -684,6 +711,8 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
           createdAt: page.createdAt,
           updatedAt: page.updatedAt,
           htmlHead: htmlHeadContent,
+          faqs,
+          faqSchema: Boolean(site.faq_schema),
         })}
       </Head>
       <style dangerouslySetInnerHTML={{ __html: dynamicStyles }} />
@@ -763,6 +792,7 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
           </div>
         </header>
 
+        <main>
         <section
           className="hero-section"
           style={{
@@ -799,7 +829,7 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
         {processedContent && (
           <section className="content-section">
             <div className="container">
-              <div className="content-wrapper" dangerouslySetInnerHTML={{ __html: processedContent }} />
+              <div className="content-wrapper" dangerouslySetInnerHTML={{ __html: wrapH2Sections(processedContent) }} />
             </div>
           </section>
         )}
@@ -831,6 +861,8 @@ export default function MinimalTemplate({ page, site }: { page: PageData; site: 
             </div>
           </section>
         )}
+
+        </main>
 
         <footer>
           <div className="container">
