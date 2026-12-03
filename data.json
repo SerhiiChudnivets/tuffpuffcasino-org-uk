@@ -93,10 +93,10 @@
   "color_main_btn_text": "#000000",
   "cta_background": "#59FF8B",
   "logo": {
-    "url": "/uploads/tuffpuff-casino-logo.webp"
+    "url": "/uploads/tuffpuff-logo.webp"
   },
   "popup_logo": {
-    "url": "/uploads/tuffpuff-casino-logo.webp"
+    "url": "/uploads/tuffpuff-logo.webp"
   },
   "main_background_img": {
     "url": "/uploads/tuffpuff-casino-baner.webp"
@@ -283,8 +283,8 @@
     }
   ],
   "url": "tuffpuffcasino.org.uk",
-  "_generated_at": "2026-12-03T13:58:04.776Z",
+  "_generated_at": "2026-12-03T14:19:47.162Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-03T13:58:05.516Z",
-  "_deploy_trigger": "665z7a"
+  "_last_deploy": "2026-12-03T14:19:47.846Z",
+  "_deploy_trigger": "jzhdv"
 }
